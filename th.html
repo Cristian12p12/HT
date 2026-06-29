@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta de Amor</title>
+
+<style>
+    body{
+        margin:0;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        background:linear-gradient(pink, #ff4d6d);
+        font-family:Arial, sans-serif;
+        flex-direction:column;
+        overflow:hidden;
+    }
+
+    button{
+        padding:15px 30px;
+        font-size:18px;
+        border:none;
+        border-radius:30px;
+        cursor:pointer;
+        background:red;
+        color:white;
+        margin-bottom:20px;
+        cursor:pointer;
+    }
+
+    .carta{
+        width:320px;
+        background:white;
+        padding:25px;
+        border-radius:20px;
+        text-align:center;
+        box-shadow:0 5 15px rgba(0,0,0,0.3);
+        display:none;
+        animation:aparecer 0.8s;
+    }
+
+    .osito{
+        font-size:80px;
+        position:relative;
+    }
+
+     .beso{
+        position:absolute;
+        left:50%;
+        top:20px;
+        font-size:30px;
+        animation:volar 2s infinite;
+    }
+
+    @keyframes volar{
+        0%{
+            transform:translate(0,0);
+            opacity:1;
+        }
+        100%{
+            transform:translate(100px,-80px);
+            opacity:0;
+        }
+    }
+
+    @keyframes aparecer{
+        from{
+            opacity:0;
+            transform:scale(0);
+        }
+        to{
+            opacity:1;
+            transform:scale(1);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<button onclick="abrirCerrar()">💌 Abrir Carta</button>
+
+<div class="carta" id="carta">
+    <div class="osit0">
+       🧸
+       <span class="beso">💋</span>
+    </div>
+
+    <h2>Para Ti ❤️</h2>
+    <p>
+        Eres la persona más especial de mi vida.
+        Gracias por iluminar mis días con tu sonrisa.
+        Te amo muchísimo. 💖
+    </p>
+</div>
+
+<script>
+function abrirCerrar(){
+    let carta = document.getElementById("carta");
+    let boton = document.querySelector("button");
+
+    if(carta.style.display === "none" || carta.style.display === ""){
+        carta.style.display = "block";
+        boton.innerHTML = "💌 Cerrar Carta";
+    } else {
+        carta.style.display = "none";
+        boton.innerHTML = "💌 Abrir Carta";
+    }
+}
+</script>
+
+</body>
+</html>

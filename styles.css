@@ -1,0 +1,14 @@
+.osit0{
+   font-Size:80px;
+   display:inline-block;
+   animation:beso 1.5s infinite alternate
+}
+
+@keyframes beso{
+    from{
+        transform:scale(1) rotate(-5deg);
+    }
+    to{
+        transform:scale(1.2) rotate(5deg);
+    }
+}
